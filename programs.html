@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Programs at Boulevard Bible Baptist Church">
+<title>Programs | Boulevard Bible Baptist Church</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--maroon:#8B1538;
+--maroon-dark:#6B0F2A;
+--green:#4A7C59;
+--gold:#D4AF37;
+--white:#fff;
+--gray:#666;
+--gray-dark:#333;
+--cream:#FAF9F6;
+
+--font-heading:'Montserrat',sans-serif;
+--font-body:'Open Sans',sans-serif;
+
+--shadow-sm:0 2px 8px rgba(0,0,0,.08);
+--shadow-md:0 6px 20px rgba(0,0,0,.12);
+}
+
+body{
+font-family:var(--font-body);
+color:var(--gray-dark);
+line-height:1.6;
+background:var(--cream);
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:#fff;
+z-index:1000;
+box-shadow:var(--shadow-sm);
+}
+
+.header-container{
+max-width:1400px;
+margin:auto;
+padding:1.125rem 2rem;
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:120px;
+}
+
+.logo-container{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:1rem;
+text-decoration:none;
+}
+
+.logo-img{
+width:110px;
+height:110px;
+object-fit:contain;
+}
+
+.school-name{
+font-family:var(--font-heading);
+font-weight:800;
+color:var(--maroon);
+font-size:1.5rem;
+white-space:nowrap;
+line-height:1.2;
+}
+
+.school-acronym{
+font-size:0.9rem;
+color:var(--green);
+font-weight:600;
+}
+
+.page-header{
+margin-top:120px;
+padding:4rem 2rem;
+background:var(--maroon);
+color:#fff;
+text-align:center;
+}
+
+.page-header h1{
+font-family:var(--font-heading);
+font-size:3rem;
+margin-bottom:1rem;
+}
+
+.content-section{
+padding:5rem 2rem;
+background:var(--cream);
+}
+
+.section-container{
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+font-family:var(--font-heading);
+font-size:2.5rem;
+color:var(--maroon);
+text-align:center;
+margin-bottom:3rem;
+}
+
+.cards-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:2rem;
+}
+
+.card{
+background:#fff;
+padding:2.5rem;
+border-radius:16px;
+box-shadow:var(--shadow-sm);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:var(--shadow-md);
+}
+
+.card h3{
+color:var(--maroon-dark);
+font-family:var(--font-heading);
+margin-bottom:1rem;
+font-size:1.5rem;
+}
+
+.card p{
+color:var(--gray);
+line-height:1.8;
+}
+
+footer{
+background:var(--maroon-dark);
+color:rgba(255,255,255,.85);
+padding:4rem 2rem 2rem;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<a class="logo-container" href="index.html">
+<img src="bbbc.jpg" class="logo-img" alt="BBBC Logo">
+<div>
+<div class="school-acronym">Little Bamboo Church</div>
+<div class="school-name">Boulevard Bible Baptist Church</div>
+</div>
+</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="admissions.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="page-header">
+<h1>Our Programs</h1>
+<p>Ministries and activities at Boulevard Bible Baptist Church</p>
+</section>
+
+<section class="content-section">
+<div class="section-container">
+<h2 class="section-title">Church Programs & Ministries</h2>
+
+<div class="cards-grid">
+<div class="card">
+<h3>Sunday Worship Services</h3>
+<p>Join us every Sunday for spirit-filled worship and biblically sound teaching. Our services feature congregational singing, prayer, and expository preaching from God's Word.</p>
+</div>
+
+<div class="card">
+<h3>Sunday School</h3>
+<p>Bible study classes for all ages every Sunday morning. Learn God's Word in small groups with dedicated teachers and engaging curriculum.</p>
+</div>
+
+<div class="card">
+<h3>Prayer Meeting</h3>
+<p>Weekly prayer meetings where we come together to seek God's guidance, intercede for one another, and grow in our prayer life.</p>
+</div>
+
+<div class="card">
+<h3>Youth Ministry</h3>
+<p>Programs designed for teenagers and young adults to grow in their faith, build Christian friendships, and serve God together.</p>
+</div>
+
+<div class="card">
+<h3>Children's Ministry</h3>
+<p>Age-appropriate Bible lessons, activities, and programs to help children learn about Jesus and grow in their relationship with God.</p>
+</div>
+
+<div class="card">
+<h3>Discipleship Groups</h3>
+<p>Small groups for spiritual growth, Bible study, mentorship, and accountability in following Christ.</p>
+</div>
+
+<div class="card">
+<h3>Community Outreach</h3>
+<p>Mission trips, service projects, and local community engagement to share the love of Christ with others.</p>
+</div>
+
+<div class="card">
+<h3>Music Ministry</h3>
+<p>Choir, special music, and congregational singing to worship God and edify the church through music.</p>
+</div>
+
+<div class="card">
+<h3>Women's Ministry</h3>
+<p>Bible studies, fellowship events, and service opportunities for women to grow together in Christ.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-container">
+<p>&copy; 2024 Boulevard Bible Baptist Church. All rights reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>

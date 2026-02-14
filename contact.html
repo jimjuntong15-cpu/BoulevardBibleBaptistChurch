@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Boulevard Bible Baptist Church">
+<title>Contact Us | Boulevard Bible Baptist Church</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--maroon:#8B1538;
+--maroon-dark:#6B0F2A;
+--green:#4A7C59;
+--gold:#D4AF37;
+--white:#fff;
+--gray:#666;
+--gray-dark:#333;
+--cream:#FAF9F6;
+
+--font-heading:'Montserrat',sans-serif;
+--font-body:'Open Sans',sans-serif;
+
+--shadow-sm:0 2px 8px rgba(0,0,0,.08);
+--shadow-md:0 6px 20px rgba(0,0,0,.12);
+}
+
+body{
+font-family:var(--font-body);
+color:var(--gray-dark);
+line-height:1.6;
+background:var(--cream);
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:#fff;
+z-index:1000;
+box-shadow:var(--shadow-sm);
+}
+
+.header-container{
+max-width:1400px;
+margin:auto;
+padding:1.125rem 2rem;
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:120px;
+}
+
+.logo-container{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:1rem;
+text-decoration:none;
+}
+
+.logo-img{
+width:110px;
+height:110px;
+object-fit:contain;
+}
+
+.school-name{
+font-family:var(--font-heading);
+font-weight:800;
+color:var(--maroon);
+font-size:1.5rem;
+white-space:nowrap;
+line-height:1.2;
+}
+
+.school-acronym{
+font-size:0.9rem;
+color:var(--green);
+font-weight:600;
+}
+
+.page-header{
+margin-top:120px;
+padding:4rem 2rem;
+background:var(--maroon);
+color:#fff;
+text-align:center;
+}
+
+.page-header h1{
+font-family:var(--font-heading);
+font-size:3rem;
+margin-bottom:1rem;
+}
+
+.content-section{
+padding:5rem 2rem;
+background:#fff;
+}
+
+.section-container{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:4rem;
+}
+
+.contact-info{
+}
+
+.section-title{
+font-family:var(--font-heading);
+font-size:2.5rem;
+color:var(--maroon);
+margin-bottom:2rem;
+}
+
+.info-item{
+margin-bottom:2rem;
+}
+
+.info-item h3{
+font-family:var(--font-heading);
+color:var(--maroon-dark);
+margin-bottom:0.5rem;
+font-size:1.3rem;
+}
+
+.info-item p{
+color:var(--gray);
+font-size:1.1rem;
+line-height:1.8;
+}
+
+.contact-form{
+}
+
+.form-group{
+margin-bottom:1.5rem;
+}
+
+.form-group label{
+display:block;
+font-weight:600;
+margin-bottom:0.5rem;
+color:var(--gray-dark);
+}
+
+.form-group input,
+.form-group textarea{
+width:100%;
+padding:0.75rem;
+border:1px solid #ddd;
+border-radius:8px;
+font-family:var(--font-body);
+font-size:1rem;
+}
+
+.form-group textarea{
+min-height:150px;
+resize:vertical;
+}
+
+.submit-btn{
+background:var(--maroon);
+color:#fff;
+padding:1rem 2rem;
+border:none;
+border-radius:8px;
+font-weight:700;
+font-size:1rem;
+cursor:pointer;
+}
+
+.submit-btn:hover{
+background:var(--maroon-dark);
+}
+
+.schedule-box{
+background:var(--cream);
+padding:2rem;
+border-radius:12px;
+margin-top:2rem;
+}
+
+.schedule-box h3{
+font-family:var(--font-heading);
+color:var(--maroon);
+margin-bottom:1rem;
+}
+
+.schedule-item{
+display:flex;
+justify-content:space-between;
+padding:0.75rem 0;
+border-bottom:1px solid #ddd;
+}
+
+.schedule-item:last-child{
+border-bottom:none;
+}
+
+footer{
+background:var(--maroon-dark);
+color:rgba(255,255,255,.85);
+padding:4rem 2rem 2rem;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+
+@media (max-width: 768px){
+.section-container{
+grid-template-columns:1fr;
+gap:3rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<a class="logo-container" href="index.html">
+<img src="bbbc.jpg" class="logo-img" alt="BBBC Logo">
+<div>
+<div class="school-acronym">Little Bamboo Church</div>
+<div class="school-name">Boulevard Bible Baptist Church</div>
+</div>
+</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="admissions.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="page-header">
+<h1>Contact Us</h1>
+<p>We'd love to hear from you</p>
+</section>
+
+<section class="content-section">
+<div class="section-container">
+<div class="contact-info">
+<h2 class="section-title">Get in Touch</h2>
+
+<div class="info-item">
+<h3>📍 Address</h3>
+<p>Boulevard Bible Baptist Church Brgy13, Prk.Boulevard<br>
+Bacolod City, Negros Occidental<br>
+Philippines, 6100.</p>
+</div>
+
+<div class="info-item">
+<h3>📞 Phone</h3>
+<p>+639307246884</p>
+</div>
+
+<div class="info-item">
+<h3>✉️ Email</h3>
+<p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a9c0c7cfc6e9cbcbcbca84cbc8cac6c5c6cd87cac6c4">jimjuntong15@gmail.com</a></p>
+</div>
+
+<div class="schedule-box">
+<h3>Service Schedule</h3>
+<div class="schedule-item">
+<span><strong>Sunday School</strong></span>
+<span>9:00 AM</span>
+</div>
+<div class="schedule-item">
+<span><strong>Sermon Message</strong></span>
+<span>10:30 AM</span>
+</div>
+<div class="schedule-item">
+<span><strong>Sunday Afternoon Service</strong></span>
+<span>3:00 PM</span>
+</div>
+<div class="schedule-item">
+<span><strong>Thursday Prayer Meeting</strong></span>
+<span>5:00 PM</span>
+</div>
+</div>
+</div>
+
+<div class="contact-form">
+<h2 class="section-title">Send us a Message</h2>
+
+<form action="https://formspree.io/f/xykdwydq" method="POST">
+<div class="form-group">
+<label for="name">Name</label>
+<input type="text" id="name" name="name" required>
+</div>
+
+<div class="form-group">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+</div>
+
+<div class="form-group">
+<label for="phone">Phone</label>
+<input type="tel" id="phone" name="phone">
+</div>
+
+<div class="form-group">
+<label for="message">Message</label>
+<textarea id="message" name="message" required></textarea>
+</div>
+
+<button type="submit" class="submit-btn">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="f
+

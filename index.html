@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Boulevard Bible Baptist Church - Founded 2010 - Premier religious institution in Bacolod City">
+<title>Boulevard Bible Baptist Church | BBBC Bacolod City</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--maroon:#8B1538;
+--maroon-dark:#6B0F2A;
+--green:#4A7C59;
+--gold:#D4AF37;
+--white:#fff;
+--gray:#666;
+--gray-dark:#333;
+--cream:#FAF9F6;
+
+--font-heading:'Montserrat',sans-serif;
+--font-body:'Open Sans',sans-serif;
+
+--shadow-sm:0 2px 8px rgba(0,0,0,.08);
+--shadow-md:0 6px 20px rgba(0,0,0,.12);
+}
+
+body{
+font-family:var(--font-body);
+color:var(--gray-dark);
+line-height:1.6;
+background-image:url("bbbcbackground.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+background-repeat:no-repeat;
+}
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.5);
+z-index:-1;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:#fff;
+z-index:1000;
+box-shadow:var(--shadow-sm);
+}
+
+.header-container{
+max-width:1400px;
+margin:auto;
+padding:1.125rem 2rem;
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:120px;
+}
+
+.logo-container{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:1rem;
+text-decoration:none;
+}
+
+.logo-img{
+width:110px;
+height:110px;
+object-fit:contain;
+}
+
+.school-name{
+font-family:var(--font-heading);
+font-weight:800;
+color:var(--maroon);
+font-size:1.5rem;
+white-space:nowrap;
+line-height:1.2;
+}
+
+.school-acronym{
+font-size:0.9rem;
+color:var(--green);
+font-weight:600;
+}
+
+.hero{
+margin-top:120px;
+min-height:calc(100vh - 120px);
+display:flex;
+align-items:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.55);
+}
+
+.hero-container{
+max-width:1200px;
+margin:auto;
+padding:4rem 2rem;
+text-align:center;
+position:relative;
+z-index:1;
+}
+
+.hero-badge{
+display:inline-block;
+padding:.5rem 1.25rem;
+border-radius:50px;
+background:rgba(255,255,255,.2);
+color:var(--gold);
+font-weight:700;
+margin-bottom:1.5rem;
+}
+
+.hero h1{
+font-family:var(--font-heading);
+font-size:clamp(2.3rem,5vw,4rem);
+font-weight:800;
+color:#fff;
+margin-bottom:1.25rem;
+}
+
+.hero-highlight{color:var(--gold)}
+
+.hero-tagline{
+color:rgba(255,255,255,.9);
+max-width:700px;
+margin:0 auto 2.5rem;
+font-size:1.1rem;
+}
+
+.hero-stats{
+display:flex;
+justify-content:center;
+gap:3rem;
+margin-bottom:2.5rem;
+flex-wrap:wrap;
+}
+
+.stat-number{
+font-size:2.3rem;
+font-weight:800;
+color:var(--gold);
+}
+
+.stat-label{
+color:rgba(255,255,255,.85);
+font-size:.9rem;
+}
+
+.cta-group{
+display:flex;
+justify-content:center;
+gap:1rem;
+flex-wrap:wrap;
+}
+
+.cta-button{
+padding:1rem 2rem;
+border-radius:8px;
+font-weight:700;
+text-decoration:none;
+display:inline-flex;
+align-items:center;
+gap:.75rem;
+}
+
+.cta-primary{
+background:var(--gold);
+color:var(--maroon-dark);
+}
+
+.cta-secondary{
+border:2px solid rgba(255,255,255,.5);
+color:#fff;
+}
+
+footer{
+background:var(--maroon-dark);
+color:rgba(255,255,255,.85);
+padding:4rem 2rem 2rem;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<a class="logo-container" href="index.html">
+<img src="bbbc.jpg" class="logo-img" alt="BBBC Logo">
+<div>
+<div class="school-acronym">Little Bamboo Church</div>
+<div class="school-name">Boulevard Bible Baptist Church</div>
+</div>
+</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="admissions.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-container">
+<div class="hero-badge">Started 2010</div>
+<h1>Faithfully Committed for <span class="hero-highlight">15 Years</span></h1>
+<p class="hero-tagline">
+Boulevard Bible Baptist Church has been shaping faithful members since 2010.
+</p>
+
+<div class="hero-stats">
+<div>
+<div class="stat-number">15+</div>
+<div class="stat-label">Years of Faithfulness</div>
+</div>
+<div>
+
+</div>
+</div>
+
+<div class="cta-group">
+<a href="contact.html" class="cta-button cta-primary">Join Us</a>
+<a href="about.html" class="cta-button cta-secondary">Learn More</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-container">
+<p>&copy; 2024 Boulevard Bible Baptist Church. All rights reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>

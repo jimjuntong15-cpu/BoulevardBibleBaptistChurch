@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Join Boulevard Bible Baptist Church">
+<title>Admissions | Boulevard Bible Baptist Church</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--maroon:#8B1538;
+--maroon-dark:#6B0F2A;
+--green:#4A7C59;
+--gold:#D4AF37;
+--white:#fff;
+--gray:#666;
+--gray-dark:#333;
+--cream:#FAF9F6;
+
+--font-heading:'Montserrat',sans-serif;
+--font-body:'Open Sans',sans-serif;
+
+--shadow-sm:0 2px 8px rgba(0,0,0,.08);
+--shadow-md:0 6px 20px rgba(0,0,0,.12);
+}
+
+body{
+font-family:var(--font-body);
+color:var(--gray-dark);
+line-height:1.6;
+background:var(--cream);
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:#fff;
+z-index:1000;
+box-shadow:var(--shadow-sm);
+}
+
+.header-container{
+max-width:1400px;
+margin:auto;
+padding:1.125rem 2rem;
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:120px;
+}
+
+.logo-container{
+display:flex;
+flex-direction:row;
+align-items:center;
+gap:1rem;
+text-decoration:none;
+}
+
+.logo-img{
+width:110px;
+height:110px;
+object-fit:contain;
+}
+
+.school-name{
+font-family:var(--font-heading);
+font-weight:800;
+color:var(--maroon);
+font-size:1.5rem;
+white-space:nowrap;
+line-height:1.2;
+}
+
+.school-acronym{
+font-size:0.9rem;
+color:var(--green);
+font-weight:600;
+}
+
+.page-header{
+margin-top:120px;
+padding:4rem 2rem;
+background:var(--maroon);
+color:#fff;
+text-align:center;
+}
+
+.page-header h1{
+font-family:var(--font-heading);
+font-size:3rem;
+margin-bottom:1rem;
+}
+
+.content-section{
+padding:5rem 2rem;
+background:#fff;
+}
+
+.section-container{
+max-width:900px;
+margin:auto;
+}
+
+.section-title{
+font-family:var(--font-heading);
+font-size:2.5rem;
+color:var(--maroon);
+text-align:center;
+margin-bottom:2rem;
+}
+
+.content-text{
+color:var(--gray);
+margin-bottom:1.5rem;
+font-size:1.1rem;
+line-height:1.8;
+}
+
+.info-box{
+background:var(--cream);
+padding:2rem;
+border-radius:12px;
+margin:2rem 0;
+border-left:4px solid var(--maroon);
+}
+
+.info-box h3{
+font-family:var(--font-heading);
+color:var(--maroon);
+margin-bottom:1rem;
+}
+
+.steps-list{
+list-style:none;
+counter-reset:step-counter;
+}
+
+.steps-list li{
+counter-increment:step-counter;
+margin-bottom:1.5rem;
+padding-left:3rem;
+position:relative;
+}
+
+.steps-list li::before{
+content:counter(step-counter);
+position:absolute;
+left:0;
+top:0;
+background:var(--maroon);
+color:#fff;
+width:2rem;
+height:2rem;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.cta-button{
+display:inline-block;
+padding:1rem 2rem;
+background:var(--gold);
+color:var(--maroon-dark);
+border-radius:8px;
+font-weight:700;
+text-decoration:none;
+margin-top:2rem;
+}
+
+.cta-button:hover{
+background:var(--maroon);
+color:#fff;
+}
+
+footer{
+background:var(--maroon-dark);
+color:rgba(255,255,255,.85);
+padding:4rem 2rem 2rem;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<a class="logo-container" href="index.html">
+<img src="bbbc.jpg" class="logo-img" alt="BBBC Logo">
+<div>
+<div class="school-acronym">Little Bamboo Church</div>
+<div class="school-name">Boulevard Bible Baptist Church</div>
+</div>
+</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="programs.html">Programs</a>
+<a href="admissions.html">Admissions</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<section class="page-header">
+<h1>Join Our Church</h1>
+<p>Become part of the Boulevard Bible Baptist Church family</p>
+</section>
+
+<section class="content-section">
+<div class="section-container">
+<h2 class="section-title">Membership Information</h2>
+
+<p class="content-text">
+We welcome all who desire to follow Jesus Christ and be part of our church family. Membership at Boulevard Bible Baptist Church is open to those who have accepted Jesus Christ as their personal Savior and desire to commit to our church fellowship.
+</p>
+
+<div class="info-box">
+<h3>What We Believe</h3>
+<p>Boulevard Bible Baptist Church is a fundamental, independent Baptist church. We believe in the inspiration and authority of the Bible, salvation by grace through faith in Jesus Christ alone, and the importance of local church membership.</p>
+</div>
+
+<h3 style="font-family:var(--font-heading);font-size:2rem;color:var(--maroon);margin-top:3rem;margin-bottom:1.5rem;">Steps to Membership</h3>
+
+<ol class="steps-list">
+<li>
+<strong>Visit Our Services</strong><br>
+Attend our Sunday worship services and get to know our church family.
+</li>
+<li>
+<strong>Meet with the Pastor</strong><br>
+Schedule a meeting with our pastor to discuss your faith and desire for membership.
+</li>
+<li>
+<strong>Complete Membership Class</strong><br>
+Attend our membership class to learn about our church's beliefs, vision, and expectations.
+</li>
+<li>
+<strong>Baptism (if necessary)</strong><br>
+If you have not been baptized by immersion after salvation, we will arrange for your baptism.
+</li>
+<li>
+<strong>Formal Membership</strong><br>
+Present yourself before the church and be received as a member.
+</li>
+</ol>
+
+<div class="info-box">
+<h3>Membership Benefits</h3>
+<p>As a member, you can participate in church decisions, serve in leadership positions, and fully engage in all church ministries. Most importantly, you become part of a loving church family committed to growing together in Christ.</p>
+</div>
+
+<div style="text-align:center;">
+<a href="contact.html" class="cta-button">Contact Us to Get Started</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-container">
+<p>&copy; 2024 Boulevard Bible Baptist Church. All rights reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>
